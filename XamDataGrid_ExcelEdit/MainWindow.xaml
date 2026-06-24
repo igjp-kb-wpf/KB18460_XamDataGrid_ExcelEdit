@@ -1,0 +1,30 @@
+<Window x:Class="XamDataGrid_ExcelEdit.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:igWPF="http://schemas.infragistics.com/xaml/wpf"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:XamDataGrid_ExcelEdit"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="600">
+    <Grid>
+        <igWPF:XamDataGrid x:Name="xamDataGrid1" DataSource="{Binding}" PreviewKeyDown="xamDataGrid1_PreviewKeyDown">
+            <igWPF:XamDataGrid.FieldLayoutSettings>
+                <igWPF:FieldLayoutSettings AutoGenerateFields="False" />
+            </igWPF:XamDataGrid.FieldLayoutSettings>
+            <igWPF:XamDataGrid.FieldLayouts>
+                <igWPF:FieldLayout>
+                    <igWPF:FieldLayout.FieldSettings>
+                        <igWPF:FieldSettings IsAutoEditModeEnabled="True" CellClickAction="SelectCell"/>
+                    </igWPF:FieldLayout.FieldSettings>
+                    <igWPF:FieldLayout.Fields>
+                        <igWPF:Field Name="Test1"/>
+                        <igWPF:Field Name="Test2"/>
+                        <igWPF:Field Name="Test3"/>
+                        <igWPF:Field Name="Test4"/>
+                    </igWPF:FieldLayout.Fields>
+                </igWPF:FieldLayout>
+            </igWPF:XamDataGrid.FieldLayouts>
+        </igWPF:XamDataGrid>
+    </Grid>
+</Window>
